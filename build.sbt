@@ -13,7 +13,7 @@ val V = new {
   val munit = "1.2.4"
   val munitTaglessFinal = "0.2.0"
   val proxyVole = "1.1.9"
-  val trustmanagerUtils = "1.1.0"
+  val trustmanagerUtils = "1.2.0"
 }
 
 lazy val commonSettings: Seq[Setting[_]] = Seq(
